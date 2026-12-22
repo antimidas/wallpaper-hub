@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local tooling / editor leftovers
+*.egg-info/
+.idea/
+.vs/

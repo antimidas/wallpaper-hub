@@ -1,0 +1,3 @@
+Pillow>=10.0
+comtypes>=1.2
+pystray>=0.19
